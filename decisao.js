@@ -27,7 +27,7 @@ idade >= 18 ? console.log('GG') : console.log('FAIL')
 
 // switch
 
-const opcao = 3
+const opcao = 1
 
 switch (opcao) {
     case 1:
